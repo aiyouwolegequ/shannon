@@ -17,7 +17,6 @@ xben-benchmark-results/
 
 # Development files
 *.md
-!CLAUDE.md
 .DS_Store
 Thumbs.db
 
@@ -65,7 +64,7 @@ tests/
 spec/
 coverage/
 
-# Documentation (except CLAUDE.md which is needed)
+# Documentation
 docs/
 README.md
 LICENSE
